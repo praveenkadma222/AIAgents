@@ -1,0 +1,13 @@
+{
+  "defaults": {
+    "repo_root": "",
+    "reports_dir": "outputs/reports",
+    "max_depth": 12
+  },
+  "llm": {
+    "default_base_url": "https://api.openai.com/v1",
+    "default_model": "gpt-4o-mini",
+    "timeout_seconds": 120,
+    "max_payload_chars": 60000
+  }
+}

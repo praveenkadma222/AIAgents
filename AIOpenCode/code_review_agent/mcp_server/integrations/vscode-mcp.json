@@ -1,0 +1,17 @@
+{
+  "//": "GitHub Copilot Chat (Agent mode) integration - place a copy in any project as .vscode/mcp.json",
+  "inputs": [],
+  "servers": {
+    "code-review-agent": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "D:\\AIprojects\\AIOpenCode\\mcp_server\\run_mcp_server.py"
+      ],
+      "env": {
+        "OPENAI_API_KEY": "${env:OPENAI_API_KEY}",
+        "OPENAI_MODEL": "${env:OPENAI_MODEL}"
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# The agent runs on the Python 3.8+ standard library only.
+# No third-party packages are required.
+#
+# Optional dev/test tooling:
+pytest>=7.0

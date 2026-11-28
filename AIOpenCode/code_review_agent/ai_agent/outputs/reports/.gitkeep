@@ -1,0 +1,2 @@
+# Default output location for Markdown review reports
+# (configurable in config/agent_config.json -> defaults.reports_dir)

@@ -1,0 +1,8 @@
+<h2>Orders</h2>
+<app-order-header [title]="'Order History'"></app-order-header>
+<input [(ngModel)]="customerId" />
+<div *ngIf="total > 10000">Bulk order detected</div>
+<div *ngFor="let o of orders">
+  Price with discount: {{ o.amount | discount: o.quantity }}
+  <button *ngIf="canCancel(o)" (click)="orderService.cancel(o.id)">Cancel</button>
+</div>

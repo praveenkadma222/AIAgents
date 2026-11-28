@@ -1,0 +1,3 @@
+# MCP server: pure Python 3.8+ stdlib. Depends on the sibling ../ai_agent project.
+# Optional dev/test tooling:
+pytest>=7.0
